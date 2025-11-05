@@ -4,11 +4,11 @@
   "description": "MERN Stack Task Management System",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
     "client": "cd client && npm start",
     "server": "nodemon server.js",
-    "build": "cd client && npm run build",
+    "build": "node init && cd client && npm run build",
     "setup": "node setup.js",
     "heroku-postbuild": "NPM_CONFIG_PRODUCTION=false npm install --prefix client && npm run build --prefix client"
   },
@@ -25,7 +25,11 @@
   "devDependencies": {
     "nodemon": "^3.0.1"
   },
-  "keywords": ["mern", "task-management", "role-based"],
+  "keywords": [
+    "mern",
+    "task-management",
+    "role-based"
+  ],
   "author": "Your Name",
   "license": "MIT"
 }

@@ -9,7 +9,6 @@ Desktop.ini
 # -----------------------------
 # Editors / IDEs
 # -----------------------------
-.vscode/
 !.vscode/settings.json
 !.vscode/extensions.json
 .idea/
@@ -37,8 +36,6 @@ lerna-debug.log*
 # Environment & secrets
 # (keep example env files)
 # -----------------------------
-.env
-.env.local
 .env.*.local
 .envrc
 *.key
@@ -141,3 +138,4 @@ obj/
 # -----------------------------
 # Java / Kotlin (gradle/maven)
 # ----
+config.bat
